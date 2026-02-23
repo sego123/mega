@@ -1,0 +1,7 @@
+project_root
+    index.html
+    README.txt
+    css
+        style.css
+    js
+        app.js

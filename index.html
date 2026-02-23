@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Fonts (Mulish + Montserrat) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&amp;family=Mulish:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="css/style.min.css" rel="stylesheet"/>
+<title>ЖК Мега</title>
+<link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet"/></head>
+<body>
+<section class="hero">
+<div class="container-fluid p-0">
+<div class="row g-0 hero__row">
+<!-- LEFT -->
+<div class="col-12 col-lg-6 hero__left">
+<div class="hero__content">
+<div class="hero__logo">
+<div class="hero__logo-title">МЕГА</div>
+<div class="hero__logo-subtitle">ЖИЛЫЕ КВАРТАЛЫ</div>
+</div>
+<h1 class="hero__title">
+            Новый современный<br/>
+            микрорайон в центре Каширы
+          </h1>
+<a class="btn hero__btn" href="#">
+            СКОРО СТАРТ ПРОДАЖ
+          </a>
+</div>
+</div>
+<!-- RIGHT -->
+<div class="col-12 col-lg-6 hero__right">
+<div class="hero__slide">
+<div aria-label="Слайдер hero" class="hero__swiper swiper js-hero-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide hero__swiper-slide" style="background-image:url('img/slider/s1.jpg');"></div>
+<div class="swiper-slide hero__swiper-slide" style="background-image:url('img/slider/s2.jpg');"></div>
+<div class="swiper-slide hero__swiper-slide" style="background-image:url('img/slider/s3.jpg');"></div>
+</div>
+</div>
+<div class="hero__controls">
+<div class="hero__nav">
+<button aria-label="Предыдущий слайд" class="hero__icon-btn" type="button">
+<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20">
+<path d="M14 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<button aria-label="Следующий слайд" class="hero__icon-btn" type="button">
+<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20">
+<path d="M10 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+<div aria-label="Пагинация слайдера" class="hero__dots">
+<span class="hero__dot"></span>
+<span class="hero__dot"></span>
+<span class="hero__dot is-active"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--quick">
+<div class="container">
+<div class="row g-4 align-items-stretch">
+<div class="col-12 col-lg-8">
+<div class="quick__panel">
+<div class="quick__head">
+<div class="quick__title">Быстрый подбор</div>
+<div class="quick__prices">
+<span>от <strong>4 438 014 ₽</strong></span>
+<span>до <strong>13 517 950 ₽</strong></span>
+</div>
+</div>
+<div class="quick__body">
+<div aria-label="Тип квартиры" class="quick__tabs nav" role="tablist">
+<button class="quick__tab is-active" type="button">Студия</button>
+<button class="quick__tab" type="button">1-комн.кв</button>
+<button class="quick__tab" type="button">2-комн.кв</button>
+<button class="quick__tab" type="button">С ключами</button>
+</div>
+<a class="btn quick__cta" href="#">
+              Смотреть все виды квартир
+              <span aria-hidden="true" class="quick__cta-icon">↗</span>
+</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-lg-4">
+<div aria-label="Промо баннер" class="quick__banner">
+<div aria-hidden="true" class="quick__banner-family"></div>
+<div aria-hidden="true" class="quick__banner-building"></div>
+</div>
+</div>
+</div>
+<div class="row g-4 mt-2">
+<div class="col-12 col-md-6 col-lg-4">
+<article class="pos-card">
+<div class="pos-card__media pos-card__media--1">
+<img alt="" class="pos-card__img img-fluid" onerror="this.style.display=\'none\'" src="img/house/h1.jpg"/>
+<div class="pos-card__tag pos-card__tag--sale">Акция! Текст для акции</div>
+<div aria-hidden="true" class="pos-card__overlay"></div>
+<div class="pos-card__features">
+<div class="pos-card__feature">Кладовки</div>
+<div class="pos-card__feature">Коммерческие помещения</div>
+</div>
+</div>
+<div class="pos-card__footer">
+<div class="pos-card__footer-head">
+<h3 class="pos-card__name">Кашира-1</h3>
+<div class="pos-card__time">10 минут до центра</div>
+</div>
+<div class="pos-card__addr">г. Кашира, ул. Большая</div>
+<div class="pos-card__list">
+<div class="pos-card__row">
+<span><strong>Студия</strong> 31,87 м²</span>
+<span>от 9 700 ₽/мес</span>
+</div>
+<div class="pos-card__row is-accent">
+<span><strong>1-ком. кв.</strong> 35,12 м²</span>
+<span>от 100 700 ₽/мес <span aria-hidden="true" class="pos-card__arrow">→</span></span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 52,62 м²</span>
+<span>от 1 000 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 61,98 м²</span>
+<span>от 20 000 700 ₽/мес</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<article class="pos-card is-muted">
+<div class="pos-card__media pos-card__media--2">
+<img alt="" class="pos-card__img img-fluid" onerror="this.style.display=\'none\'" src="img/house/h2.jpg"/>
+<div class="pos-card__tag pos-card__tag--soon">СКОРО!</div>
+<div aria-hidden="true" class="pos-card__overlay"></div>
+<div class="pos-card__features">
+<div class="pos-card__feature">Кладовки</div>
+<div class="pos-card__feature">Коммерческие помещения</div>
+</div>
+</div>
+<div class="pos-card__footer">
+<div class="pos-card__footer-head">
+<h3 class="pos-card__name">Кашира-2</h3>
+<div class="pos-card__time">10 минут до центра</div>
+</div>
+<div class="pos-card__addr">г. Кашира, ул. Большая</div>
+<div class="pos-card__list">
+<div class="pos-card__row">
+<span><strong>Студия</strong> 31,87 м²</span>
+<span>от 9 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>1-ком. кв.</strong> 35,12 м²</span>
+<span>от 100 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 52,62 м²</span>
+<span>от 1 000 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 61,98 м²</span>
+<span>от 20 000 700 ₽/мес</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<article class="pos-card is-muted">
+<div class="pos-card__media pos-card__media--3">
+<img alt="" class="pos-card__img img-fluid" onerror="this.style.display=\'none\'" src="img/house/h3.jpg"/>
+<div class="pos-card__tag pos-card__tag--soon">СКОРО!</div>
+<div aria-hidden="true" class="pos-card__overlay"></div>
+<div class="pos-card__features">
+<div class="pos-card__feature">Кладовки</div>
+<div class="pos-card__feature">Коммерческие помещения</div>
+</div>
+</div>
+<div class="pos-card__footer">
+<div class="pos-card__footer-head">
+<h3 class="pos-card__name">Кашира-3</h3>
+<div class="pos-card__time">10 минут до центра</div>
+</div>
+<div class="pos-card__addr">г. Кашира, ул. Большая</div>
+<div class="pos-card__list">
+<div class="pos-card__row">
+<span><strong>Студия</strong> 31,87 м²</span>
+<span>от 9 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>1-ком. кв.</strong> 35,12 м²</span>
+<span>от 100 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 52,62 м²</span>
+<span>от 1 000 700 ₽/мес</span>
+</div>
+<div class="pos-card__row">
+<span><strong>2-ком. кв.</strong> 61,98 м²</span>
+<span>от 20 000 700 ₽/мес</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- QUICK TABS -->
+<section class="section section--quick-tab">
+<div class="container">
+<div class="quick__head">
+<h2 class="quick__title">МЕГА — Жилой комплекс комфорт-класса</h2>
+</div>
+<div aria-label="Преимущества" class="quick__tabs nav" role="tablist">
+<button class="quick__tab is-active active" data-bs-target="#quick-loc" data-bs-toggle="tab" data-tab="loc" id="quick-loc-tab" role="tab" type="button">
+<span class="quick__tab-label">Удобное расположение</span>
+<span class="quick__tab-line"></span>
+</button>
+<button class="quick__tab" data-bs-target="#quick-build" data-bs-toggle="tab" data-tab="build" id="quick-build-tab" role="tab" type="button">
+<span class="quick__tab-label">Комплексная застройка</span>
+<span class="quick__tab-line"></span>
+</button>
+<button class="quick__tab" data-bs-target="#quick-yard" data-bs-toggle="tab" data-tab="yard" id="quick-yard-tab" role="tab" type="button">
+<span class="quick__tab-label">Двор без машин</span>
+<span class="quick__tab-line"></span>
+</button>
+<button class="quick__tab" data-bs-target="#quick-finish" data-bs-toggle="tab" data-tab="finish" id="quick-finish-tab" role="tab" type="button">
+<span class="quick__tab-label">Улучшенная отделка</span>
+<span class="quick__tab-line"></span>
+</button>
+</div>
+<div class="tab-content"><div class="tab-pane fade show active" id="quick-loc" role="tabpanel"><div class="quick__content row g-4 align-items-center">
+<div class="col-12 col-lg-4">
+<h3 class="quick__h3">Удобное расположение</h3>
+<p class="quick__text">Новый городской квартал «Мега» расположен в центре Каширы в окружении лесопарков, имеет хорошую транспортную доступность с выездами на основные городские магистрали.</p>
+<a class="btn quick__btn" href="#">Оставить заявку</a>
+</div>
+<div class="col-12 col-lg-8">
+<div aria-label="Изображение секции (плейсхолдер)" class="quick__media"><img alt=" " class="img-fluid" loading="lazy" onerror="this.style.display='none'" src="img/section/1qt.jpg"/></div>
+</div>
+</div></div><div class="tab-pane fade" id="quick-build" role="tabpanel"><div class="quick__content row g-4 align-items-center">
+<div class="col-12 col-lg-4">
+<h3 class="quick__h3">Комплексная застройка</h3>
+<p class="quick__text">Жилые кварталы «Мега» — это современная квартальная застройка домов комфорт-класса, со всей необходимой инфраструктурой, функциональными планировочными решениями, современной архитектурой домов и единой концепцией. Общая площадь застройки около 50 га. На территории микрорайона расположатся новые: школа, детский сад, поликлиника, ФОК, магазины и торговые центры.</p>
+<a class="btn quick__btn" href="#">Оставить заявку</a>
+</div>
+<div class="col-12 col-lg-8">
+<div aria-label="Изображение секции (плейсхолдер)" class="quick__media"><img alt=" " class="img-fluid" loading="lazy" onerror="this.style.display='none'" src="img/section/2qt.jpg"/></div>
+</div>
+</div></div><div class="tab-pane fade" id="quick-yard" role="tabpanel"><div class="quick__content row g-4 align-items-center">
+<div class="col-12 col-lg-4">
+<h3 class="quick__h3">Двор без машин</h3>
+<p class="quick__text">Благодаря организации сквозных подъездов, в проекте реализована концепция «Двор без машин», что наилучшим образом отвечает современным тенденциям расстановки приоритетов на качестве жизни и безопасности. Транспортные проезды и парковочные пространства отделены от детских и спортивных площадок и мест отдыха взрослых.</p>
+<a class="btn quick__btn" href="#">Оставить заявку</a>
+</div>
+<div class="col-12 col-lg-8">
+<div aria-label="Изображение секции (плейсхолдер)" class="quick__media"><img alt=" " class="img-fluid" loading="lazy" onerror="this.style.display='none'" src="img/section/3qt.jpg"/></div>
+</div>
+</div></div><div class="tab-pane fade" id="quick-finish" role="tabpanel"><div class="quick__content row g-4 align-items-center">
+<div class="col-12 col-lg-4">
+<h3 class="quick__h3">Улучшенная отделка квартир</h3>
+<p class="quick__text">В квартирах выполнена комплексная предчистовая отделка, которая позволяет экономить время и деньги, существенно сокращает сроки выполнения ремонтных работ и дает возможность переехать в новую квартиру в кратчайшие сроки!</p>
+<a class="btn quick__btn" href="#">Оставить заявку</a>
+</div>
+<div class="col-12 col-lg-8">
+<div aria-label="Изображение секции (плейсхолдер)" class="quick__media"><img alt=" " class="img-fluid" loading="lazy" onerror="this.style.display='none'" src="img/section/4qt.jpg"/></div>
+</div>
+</div></div></div>
+</div>
+</section>
+<!-- LOCATION SECTION -->
+<section class="section section--location">
+<div class="container">
+<div class="location__head">
+<h2 class="location__title">Расположение и инфраструктура</h2>
+<p class="location__subtitle">
+        Концепция <strong>«15-минутного города»</strong> подразумевает доступность всех необходимых сервисов пешком или на велосипеде в пределах 15 минут.
+      </p>
+</div>
+<div class="location__tabs nav" role="tablist">
+<button class="location__tab is-active active" data-bs-target="#location-tab1" data-bs-toggle="tab" id="location-tab1-tab" role="tab" type="button">План 1 очереди</button>
+<button class="location__tab" data-bs-target="#location-tab2" data-bs-toggle="tab" id="location-tab2-tab" role="tab" type="button">На карте</button>
+</div>
+<div class="tab-content" style="margin-top: 12px;">
+<div class="tab-pane fade show active" id="location-tab1" role="tabpanel"><div class="location__map"><img alt=" " class="img-fluid" loading="lazy" src="img/section/1lm.jpg"/></div></div><div class="tab-pane fade" id="location-tab2" role="tabpanel"><div class="location__map"></div></div></div>
+</div>
+</section><section class="section section--gallery section--gallery-2">
+<div class="gallery__inner">
+<div class="gallery__title-wrap">
+<h2 class="gallery__title">Галерея</h2>
+<div aria-label="Навигация" class="gallery__slider-controls gallery__slider-controls--2">
+<button aria-label="Назад" class="gallery__arrow gallery__arrow--prev" type="button">
+<span aria-hidden="true" class="gallery__icon gallery__icon--prev"></span>
+</button>
+<button aria-label="Вперёд" class="gallery__arrow gallery__arrow--next" type="button">
+<span aria-hidden="true" class="gallery__icon gallery__icon--next"></span>
+</button>
+</div></div>
+<div class="gallery__slider"><div class="swiper gallery-swiper-2"><div class="swiper-wrapper"><div class="swiper-slide"><a class="gallery2-slide" data-bs-target="#galleryModal" data-bs-toggle="modal" data-img="img/gallery/1g.jpg" data-text="Всесезонный благоустроенный двор-парк во дворе каждого дома представляет собой живописное открытое пространство с выделенными функциональными спортивными, игровыми и зонами для отдыха, где дети и взрослые смогут найти занятие по душе." data-title="Современные дворы-парки" href="img/gallery/1g.jpg"><img class="img-fluid" src="img/gallery/1g.jpg"/><span class="gallery2__caption">Современные дворы-парки</span></a></div><div class="swiper-slide"><a class="gallery2-slide" data-bs-target="#galleryModal" data-bs-toggle="modal" data-img="img/gallery/2g.jpg" data-text="Мега кварталы — это индивидуальный архитектурный проект, реализованный в современном стиле и соответствующий высоким стандартам комфортного жилья. «Мега» включает в себя ансамбль корпусов переменной этажности — от 5 до 7 этажей. Чистая геометрия зданий подчеркивается благодаря использованию различных фактурных материалов в отделке фасада." data-title="Авторская архитектура" href="img/gallery/2g.jpg"><img class="img-fluid" src="img/gallery/2g.jpg"/><span class="gallery2__caption">Авторская архитектура</span></a></div><div class="swiper-slide"><a class="gallery2-slide" data-bs-target="#galleryModal" data-bs-toggle="modal" data-img="img/gallery/3g.jpg" data-text="Детство — самое важное время в жизни, поэтому в ЖК «МЕГА» созданы все условия для счастья юных резидентов. Прогулки, правильное физическое развитие и активный отдых, просторные дворы с безопасными игровыми и спортивными зонами — все условия для гармоничного роста и здорового сна." data-title="Безопасные детские площадки" href="img/gallery/3g.jpg"><img class="img-fluid" src="img/gallery/3g.jpg"/><span class="gallery2__caption">Безопасные детские площадки</span></a></div><div class="swiper-slide"><a class="gallery2-slide" data-bs-target="#galleryModal" data-bs-toggle="modal" data-img="img/gallery/4g.jpg" data-text="" data-title="Комфортные общественные пространства" href="img/gallery/4g.jpg"><img class="img-fluid" src="img/gallery/4g.jpg"/><span class="gallery2__caption">Комфортные общественные пространства</span></a></div></div></div></div>
+</div>
+</section>
+<!-- HOTSPOTS SECTION -->
+<section class="section section--hotspots">
+<div class="container">
+<div class="hotspots__head">
+<h2 class="hotspots__title">Выбрать квартиру</h2>
+</div>
+</div>
+<div class="hotspots__stage" style="background-image:url('img/section/bg-hs.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;">
+<div class="hotspots__canvas">
+<button class="hotspot" data-building="1" style="top:35%; left:30%;">
+<span class="hotspot__label">Корпус 1</span>
+<span class="hotspot__dot">+</span>
+</button>
+<button class="hotspot" data-building="2" style="top:45%; left:55%;">
+<span class="hotspot__label">Корпус 2</span>
+<span class="hotspot__dot">+</span>
+</button>
+<div class="hotspots__modal" id="building-modal">
+<button class="hotspots__close">×</button>
+<h3>Корпус 2</h3>
+<ul>
+<li>Студия 31,87 м² — от 9 700 ₽/мес</li>
+<li>1-ком. кв. 35,12 м² — от 100 700 ₽/мес</li>
+<li>2-ком. кв. 52,62 м² — от 1 000 700 ₽/мес</li>
+<li>2-ком. кв. 61,98 м² — от 20 000 700 ₽/мес</li>
+</ul>
+<a class="btn hotspots__btn" href="#">Выбрать квартиру</a>
+</div>
+</div>
+</div>
+</section>
+<!-- FORM SECTION -->
+<section class="section section--form">
+<div class="container form__wrap">
+<div class="form__content">
+<h2 class="form__title">
+        Выбрать квартиру<br/>и проконсультироваться
+      </h2>
+<form class="form__row">
+<div class="form__field">
+<input placeholder="Владимир" type="text"/>
+</div>
+<div class="form__field">
+<input placeholder="+7 (XXX) XXX-XX-XX" type="tel"/>
+</div>
+<button class="form__btn" type="submit">
+<span class="form__icon">✎</span>
+          Оставить заявку
+        </button>
+</form>
+<p class="form__disclaimer">
+        Отправляя данную форму вы соглашаетесь с политикой обработки персональных данных
+      </p>
+</div>
+<div class="form__logo">
+<div class="form__logo-title">МЕГА</div>
+<div class="form__logo-sub">ЖИЛЫЕ КВАРТАЛЫ</div>
+</div>
+</div>
+</section>
+<!-- ABOUT HOME / HOTSPOTS-3 -->
+<section class="section section--about-home" style="background-image:url('img/section/1ah.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;">
+<div class="about-home__inner d-flex flex-column flex-lg-row">
+<div class="about-home__content order-1 order-lg-1">
+<h2 class="about-home__title">О доме</h2>
+<p class="about-home__text">
+        Подчёркнутая геометрия, продуманные пропорции, качественные материалы, природные оттенки — всё это об архитектурном образе городского квартала «Мега».
+      </p>
+<p class="about-home__text">
+        Архитектурное решение нового городского квартала отражает стремление к лаконичности и функциональности, а также раскрывает согласованность облика зданий с окружающей средой.
+      </p>
+<a class="about-home__btn" href="#">Выбрать квартиру</a>
+</div>
+<div class="about-home__hotspots order-2 order-lg-2">
+<button class="about-hotspot" style="left:406px; top:139px;"></button>
+<button class="about-hotspot" style="left:599px; top:422px;"></button>
+<button class="about-hotspot" style="left:835px; top:126px;"></button>
+<button class="about-hotspot" style="left:1011px; top:635px;"></button>
+<button class="about-hotspot" style="left:1164px; top:170px;"></button>
+</div>
+</div>
+</section>
+<!-- GALLERY SECTION -->
+<section class="section section--gallery">
+<div class="gallery__inner">
+<div class="gallery__title-wrap">
+<h2 class="gallery__title">Галерея</h2>
+<div aria-label="Навигация" class="gallery__slider-controls gallery__slider-controls--1">
+<button aria-label="Назад" class="gallery__arrow gallery__arrow--prev" type="button">
+<span aria-hidden="true" class="gallery__icon gallery__icon--prev"></span>
+</button>
+<button aria-label="Вперёд" class="gallery__arrow gallery__arrow--next" type="button">
+<span aria-hidden="true" class="gallery__icon gallery__icon--next"></span>
+</button>
+</div></div>
+<div class="gallery__slider"><div class="swiper gallery-swiper"><div class="swiper-wrapper"><div class="swiper-slide"><a class="glightbox" href="img/gallery/1g.jpg"><img class="img-fluid" src="img/gallery/1g.jpg"/></a></div><div class="swiper-slide"><a class="glightbox" href="img/gallery/2g.jpg"><img class="img-fluid" src="img/gallery/2g.jpg"/></a></div><div class="swiper-slide"><a class="glightbox" href="img/gallery/3g.jpg"><img class="img-fluid" src="img/gallery/3g.jpg"/></a></div><div class="swiper-slide"><a class="glightbox" href="img/gallery/4g.jpg"><img class="img-fluid" src="img/gallery/4g.jpg"/></a></div></div></div></div>
+</div>
+</section>
+<!-- WHITEBOX SECTION -->
+<section class="section section--whitebox" style="background-image:url('img/section/wb.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;">
+<div class="whitebox__content">
+<h3 class="whitebox__title">Предчистовая<br/>отделка White Box</h3>
+<p class="whitebox__text">
+      Формат White Box — это стандарт сдачи квартиры с полной технической готовностью под финишную отделку.
+      Все основные работы выполнены, инженерные системы смонтированы. Можно сразу начинать ремонт по своему проекту.
+    </p>
+</div>
+<!-- Hotspots -->
+<button class="whitebox__hotspot" style="left:327px; top:191px;"></button>
+<button class="whitebox__hotspot" style="left:354px; top:298px;"></button>
+<button class="whitebox__hotspot" style="left:354px; top:520px;"></button>
+<button class="whitebox__hotspot" style="left:688px; top:657px;"></button>
+<button class="whitebox__hotspot" style="left:715px; top:153px;"></button>
+<button class="whitebox__hotspot" style="left:1034px; top:366px;"></button>
+<button class="whitebox__hotspot" style="left:1034px; top:434px;"></button>
+<button class="whitebox__hotspot" style="left:1123px; top:266px;"></button>
+</section>
+<!-- ADVANTAGES SECTION -->
+<section class="section section--advantages">
+<div class="advantages__inner">
+<div class="advantages__title-wrap"><div class="row align-items-center"><div class="col-12 col-lg-6"><h2 class="advantages__title section__title text-center text-lg-start">Преимущества квартир</h2></div><div class="col-12 col-lg-6 mt-3 mt-lg-0"><div class="advantages__tabs nav d-flex justify-content-start justify-content-lg-end flex-wrap gap-3" role="tablist">
+<button class="advantages__tab is-active active" data-bs-target="#advantages-tab1" data-bs-toggle="tab" id="advantages-tab1-tab" role="tab" type="button">
+<span class="advantages__label">Смарт-планировки</span>
+<span class="advantages__line"></span>
+</button>
+<button class="advantages__tab" data-bs-target="#advantages-tab2" data-bs-toggle="tab" id="advantages-tab2-tab" role="tab" type="button">
+<span class="advantages__label">Просторные кухни</span>
+</button>
+<button class="advantages__tab" data-bs-target="#advantages-tab3" data-bs-toggle="tab" id="advantages-tab3-tab" role="tab" type="button">
+<span class="advantages__label">Французские окна в кухнях</span>
+</button>
+<button class="advantages__tab" data-bs-target="#advantages-tab4" data-bs-toggle="tab" id="advantages-tab4-tab" role="tab" type="button">
+<span class="advantages__label">Гардеробные</span>
+</button>
+</div></div></div></div>
+<div class="advantages__slider">
+<div class="tab-content" style="margin-top: 12px;">
+<div class="tab-pane fade show active" id="advantages-tab1" role="tabpanel"><div class="advantages__content">
+<div class="advantages__image"></div>
+<div class="advantages__info">
+<div class="advantages__text">
+            Каждая планировка продумана до сантиметра: функциональные ниши
+            для хранения, отсутствие «потерянных» углов и рациональное зонирование.
+          </div>
+<div class="advantages__btn-wrap">
+<a class="advantages__btn" href="#">Оставить заявку</a>
+</div>
+</div>
+</div></div><div class="tab-pane fade" id="advantages-tab2" role="tabpanel"><div class="advantages__content">
+<div class="advantages__image"></div>
+<div class="advantages__info">
+<div class="advantages__text">
+            Каждая планировка продумана до сантиметра: функциональные ниши
+            для хранения, отсутствие «потерянных» углов и рациональное зонирование.
+          </div>
+<div class="advantages__btn-wrap">
+<a class="advantages__btn" href="#">Оставить заявку</a>
+</div>
+</div>
+</div></div><div class="tab-pane fade" id="advantages-tab3" role="tabpanel"><div class="advantages__content">
+<div class="advantages__image"></div>
+<div class="advantages__info">
+<div class="advantages__text">
+            Каждая планировка продумана до сантиметра: функциональные ниши
+            для хранения, отсутствие «потерянных» углов и рациональное зонирование.
+          </div>
+<div class="advantages__btn-wrap">
+<a class="advantages__btn" href="#">Оставить заявку</a>
+</div>
+</div>
+</div></div><div class="tab-pane fade" id="advantages-tab4" role="tabpanel"><div class="advantages__content">
+<div class="advantages__image"></div>
+<div class="advantages__info">
+<div class="advantages__text">
+            Каждая планировка продумана до сантиметра: функциональные ниши
+            для хранения, отсутствие «потерянных» углов и рациональное зонирование.
+          </div>
+<div class="advantages__btn-wrap">
+<a class="advantages__btn" href="#">Оставить заявку</a>
+</div>
+</div>
+</div></div></div>
+</div>
+</div>
+</section>
+<!-- PURCHASE METHODS SECTION -->
+<section class="section section--purchase">
+<div class="purchase__inner">
+<div class="purchase__head">
+<div class="purchase__title-wrap">
+<h2 class="purchase__title">Способы покупки</h2>
+</div>
+</div>
+<div aria-label="Способы покупки" class="purchase__tabs nav" role="tablist">
+<button class="purchase__tab is-active active" data-bs-target="#purchase-tab1" data-bs-toggle="tab" id="purchase-tab1-tab" role="tab" type="button">
+<span class="purchase__tab-label">Ипотека</span>
+<span class="purchase__tab-line"></span>
+</button>
+<button class="purchase__tab" data-bs-target="#purchase-tab2" data-bs-toggle="tab" id="purchase-tab2-tab" role="tab" type="button">
+<span class="purchase__tab-label">Рассрочка</span>
+<span class="purchase__tab-line"></span>
+</button>
+<button class="purchase__tab" data-bs-target="#purchase-tab3" data-bs-toggle="tab" id="purchase-tab3-tab" role="tab" type="button">
+<span class="purchase__tab-label">Материнский капитал</span>
+<span class="purchase__tab-line"></span>
+</button>
+<button class="purchase__tab" data-bs-target="#purchase-tab4" data-bs-toggle="tab" id="purchase-tab4-tab" role="tab" type="button">
+<span class="purchase__tab-label">100% оплата</span>
+<span class="purchase__tab-line"></span>
+</button>
+<button class="purchase__tab" data-bs-target="#purchase-tab5" data-bs-toggle="tab" id="purchase-tab5-tab" role="tab" type="button">
+<span class="purchase__tab-label">Дистанционная покупка</span>
+<span class="purchase__tab-line"></span>
+</button>
+<button class="purchase__tab" data-bs-target="#purchase-tab6" data-bs-toggle="tab" id="purchase-tab6-tab" role="tab" type="button">
+<span class="purchase__tab-label">Trade in</span>
+<span class="purchase__tab-line"></span>
+</button>
+</div>
+<div class="tab-content" style="margin-top: 12px;">
+<div class="tab-pane fade show active" id="purchase-tab1" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>Ипотека</h3><p>Специальные условия на покупку квартир в ЖК "Мега" от ведущих банков РФ.</p><p>Ипотечные программы:</p><ul><li>Семейная ипотека</li><li>Бюджетная ипотека</li><li>IT-ипотека</li><li>Военная</li><li>Стандартная</li></ul><p>Наши специалисты подберут для Вас оптимальную ипотечную программу и отправят заявку сразу более 5 банков-партнеров.</p><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/1p.jpg"/></div></div></div></div></div><div class="tab-pane fade" id="purchase-tab2" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>Рассрочка</h3><p>Выгодные условия Рассрочки до окончания срока строительства дома для клиентов, которым нужен небольшой срок для погашения.</p><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/2p.jpg"/></div></div></div></div></div><div class="tab-pane fade" id="purchase-tab3" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>Материнский капитал</h3><p>Принимаем государственные жилищные сертификаты, а также материнский (семейный) капитал, в счёт первоначального взноса.</p><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/3p.jpg"/></div></div></div></div></div><div class="tab-pane fade" id="purchase-tab4" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>100% оплата</h3><p>Внесите всю сумму сразу и получите дополнительную скидку на покупку квартиры в ЖК "Мега". Возможны дополнительные бонусы и акции.</p><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/4p.jpg"/></div></div></div></div></div><div class="tab-pane fade" id="purchase-tab5" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>Дистанционная покупка</h3><p>Мы ценим ваше время, поэтому наши специалисты проведут всю необходимую работу по покупке квартиры удаленно:</p><ul><li>Предоставят всю необходимую информацию об интересующей вас квартире в любом формате (фото, видео). Для этого вы можете выбрать и забронировать любую понравившуюся квартиру у нас на сайте;</li><li>После бронирования с Вами свяжется наш менеджер и проконсультируют обо всех параметрах сделки и предложит максимально выгодную для вас схему оплаты;</li><li>Наши менеджеры оформят необходимый пакет документов для рассмотрения ипотеки и отправят заявку сразу в несколько банков;</li><li>Дистанционно согласуют с вами условия покупки и ознакомят с договором;</li><li>Проведут Он-лайн заключение и регистрацию Договора долевого участия и Регистрацию прав собственности.</li></ul><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/5p.jpg"/></div></div></div></div></div><div class="tab-pane fade" id="purchase-tab6" role="tabpanel"><div class="purchase__content"><div class="row align-items-center"><div class="col-12 col-lg-3"><div class="purchase__text"><h3>Trade in</h3><p>Обменяйте вашу текущую недвижимость на новую квартиру на выгодных условиях: рыночная стоимость при продаже вашей недвижимости; фиксация цены на 3 месяца на приобретаемую квартиру.</p><div class="purchase__btn-wrap">
+<a class="purchase__btn" href="#">Оставить заявку</a>
+</div></div></div><div class="col-12 col-lg-9"><div class="purchase__media"><img alt="" class="img-fluid" src="img/section/6p.jpg"/></div></div></div></div></div></div>
+</div>
+</section>
+<!-- MORE SECTION -->
+<section class="section section--more">
+<div class="more__inner">
+<div class="more__title-wrap">
+<h2 class="more__title">Смотрите также</h2>
+</div>
+<div class="more__cards">
+<div class="more-card">
+<div class="more-card__header">
+<div class="more-card__image"><img alt="" class="img-fluid" src="img/section/1dp.jpg"/></div>
+</div>
+<div class="more-card__footer">
+<h4 class="more-card__title">Квартиры</h4>
+<p class="more-card__text">
+            Ознакомьтесь с актуальным выбором квартир в жилых комплексах от ГК «Рекон…
+          </p>
+</div>
+</div>
+<div class="more-card">
+<div class="more-card__header">
+<div class="more-card__image"><img alt="" class="img-fluid" src="img/section/2dp.jpg"/></div>
+</div>
+<div class="more-card__footer">
+<h4 class="more-card__title">Машиноместа</h4>
+<p class="more-card__text">
+            Доступны машиноместа для вашего удобства и безопасности автомобиля
+          </p>
+</div>
+</div>
+<div class="more-card">
+<div class="more-card__header">
+<div class="more-card__image"><img alt="" class="img-fluid" src="img/section/3dp.jpg"/></div>
+</div>
+<div class="more-card__footer">
+<h4 class="more-card__title">Кладовые</h4>
+<p class="more-card__text">
+            Дополнительное пространство для хранения и создания большего порядка и…
+          </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- NEWS SECTION -->
+<section class="section section--news">
+<div class="news__inner">
+<div class="news__title-wrap">
+<h2 class="news__title">Новости и акции</h2>
+</div>
+<div class="news__control"><div class="news__control-row"><div aria-label="Новости и акции" class="news__tabs nav" role="tablist">
+<button class="news-tab is-active active" data-bs-target="#news-tab1" data-bs-toggle="tab" id="news-tab1-tab" role="tab" type="button">
+<span>Новости</span>
+<div class="news-tab__line"></div>
+</button>
+<button class="news-tab" data-bs-target="#news-tab2" data-bs-toggle="tab" id="news-tab2-tab" role="tab" type="button">
+<span>Акции</span>
+</button>
+</div><div class="news__subscribe">
+<a class="news__subscribe-btn" href="#">
+          Подписаться на новости
+        </a>
+</div></div><div class="tab-content">
+<div class="tab-pane fade show active" id="news-tab1" role="tabpanel"><div class="news__grid">
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Старт продаж! ЖК Мега Кашира, 1 очередь</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Семейная ипотека на квартиры в новом жилом комплексе</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Старт продаж! ЖК Мега Кашира, 1 очередь</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card news-card--more">
+<div class="news-card__more-body">
+<div class="news-card__more-title">Подобрать квартиру...</div>
+</div>
+<div class="news-card__more-footer">
+<a class="news-card__more-btn" href="#">Все новости</a>
+</div>
+</div>
+</div></div>
+<div class="tab-pane fade" id="news-tab2" role="tabpanel"><div class="news__grid">
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Старт продаж! ЖК Мега Кашира, 1 очередь</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Семейная ипотека на квартиры в новом жилом комплексе</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card">
+<div class="news-card__header"></div>
+<div class="news-card__footer">
+<div class="news-card__text">Старт продаж! ЖК Мега Кашира, 1 очередь</div>
+<div class="news-card__date">16.01.2026</div>
+</div>
+</div>
+<div class="news-card news-card--more">
+<div class="news-card__more-body">
+<div class="news-card__more-title">Подобрать квартиру...</div>
+</div>
+<div class="news-card__more-footer">
+<a class="news-card__more-btn" href="#">Все новости</a>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+</div></section>
+<!-- STAGES SECTION -->
+<section class="section section--stages">
+<div class="stages__inner">
+<div class="stages__title-wrap">
+<h2 class="stages__title">Ход строительства</h2>
+</div>
+<div class="stages__gallery">
+<div class="stages-card">
+<div class="stages-card__tag">
+<span class="stages-card__live-dot"></span>
+<span class="stages-card__live-text">LIVE</span>
+</div>
+<div class="stages-card__footer">
+<h4 class="stages-card__title">Стройка</h4>
+<div class="stages-card__btn"></div>
+</div>
+</div>
+<div class="stages-card">
+<div class="stages-card__tag">
+<span class="stages-card__live-dot"></span>
+<span class="stages-card__live-text">LIVE</span>
+</div>
+<div class="stages-card__footer">
+<h4 class="stages-card__title">Отделка</h4>
+<div class="stages-card__btn"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FORM SECTION 2 -->
+<section class="section section--form2">
+<div class="form2__inner">
+<div class="form2__content">
+<h3 class="form2__title">
+        Выбрать квартиру<br/>и проконсультироваться
+      </h3>
+<div class="form2__form">
+<div class="form2__field">
+<label class="form2__label">Имя</label>
+<input class="form2__input" placeholder="Владимир"/>
+</div>
+<div class="form2__field">
+<label class="form2__label">Телефон</label>
+<input class="form2__input" placeholder="+7 (XXX) XXX-XX-XX"/>
+</div>
+<button class="form2__button">
+          ОСТАВИТЬ ЗАЯВКУ
+        </button>
+</div>
+<div class="form2__disclaimer">
+        Отправляя данную форму вы соглашаетесь с политикой обработки персональных данных
+      </div>
+</div>
+<div class="form2__image">
+<div class="form2__logo">МЕГА<br/><span>ЖИЛЫЕ КВАРТАЛЫ</span></div>
+</div>
+</div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Gallery slider
+  if (window.Swiper) {
+    new Swiper('.gallery-swiper', {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 16,
+      watchOverflow: true,
+      breakpoints: {
+        768: { slidesPerView: 2, spaceBetween: 16 },
+        1024: { slidesPerView: 3, spaceBetween: 20 }
+      },
+      navigation:{nextEl:'.gallery__slider-controls--1 .gallery__arrow--next',prevEl:'.gallery__slider-controls--1 .gallery__arrow--prev'},
+      pagination: {
+        el: '.gallery__pagination',
+        clickable: true
+      }
+    });
+  
+  // Gallery slider #2
+  new Swiper('.gallery-swiper-2', {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 16,
+      watchOverflow: true,
+      breakpoints: {
+        768: { slidesPerView: 2, spaceBetween: 16 },
+        1024: { slidesPerView: 3, spaceBetween: 20 }
+      },
+      navigation:{nextEl:'.gallery__slider-controls--2 .gallery__arrow--next',prevEl:'.gallery__slider-controls--2 .gallery__arrow--prev'},
+      pagination: {
+        el: '.gallery__pagination-2',
+        clickable: true
+      }
+    });
+  
+}
+
+  // Unified lightbox
+  if (window.GLightbox) {
+    GLightbox({
+      selector: '.glightbox, [data-lightbox]'
+    });
+  }
+});
+</script>
+<div aria-hidden="true" class="modal fade" id="galleryModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered modal-lg">
+<div class="modal-content">
+<button aria-label="Закрыть" class="btn-close gallery2-modal__close" data-bs-dismiss="modal" type="button"></button>
+<div class="modal-body p-0 position-relative">
+<button aria-label="Назад" class="gallery2-modal__nav gallery2-modal__nav--prev" type="button">
+<span aria-hidden="true">‹</span>
+</button>
+<button aria-label="Вперёд" class="gallery2-modal__nav gallery2-modal__nav--next" type="button">
+<span aria-hidden="true">›</span>
+</button>
+<img alt="" class="img-fluid w-100" id="galleryModalImg" src=""/>
+<div class="p-3">
+<div class="h5 mb-2" id="galleryModalTitle"></div>
+<div id="galleryModalText"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+  function getSlides(){
+    return Array.from(document.querySelectorAll('section.section--gallery-2 .gallery2-slide'));
+  }
+  function setModalContent(slide){
+    if(!slide) return;
+    const img = slide.getAttribute('data-img') || slide.getAttribute('href') || '';
+    const title = slide.getAttribute('data-title') || '';
+    const text = slide.getAttribute('data-text') || '';
+    const mImg = document.getElementById('galleryModalImg');
+    const mTitle = document.getElementById('galleryModalTitle');
+    const mText = document.getElementById('galleryModalText');
+    if(mImg) mImg.src = img;
+    if(mTitle) mTitle.textContent = title;
+    if(mText){
+      mText.innerHTML = '';
+      const parts = text.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+      if(parts.length){
+        parts.forEach(p => {
+          const el = document.createElement('p');
+          el.className = 'mb-2';
+          el.textContent = p;
+          mText.appendChild(el);
+        });
+      }
+    }
+  }
+
+  let currentIndex = -1;
+
+  document.addEventListener('click', function(e){
+    const slide = e.target.closest('section.section--gallery-2 .gallery2-slide');
+    if(!slide) return;
+    const slides = getSlides();
+    currentIndex = slides.indexOf(slide);
+    setModalContent(slide);
+  });
+
+  function go(delta){
+    const slides = getSlides();
+    if(!slides.length) return;
+    if(currentIndex < 0) currentIndex = 0;
+    currentIndex = (currentIndex + delta + slides.length) % slides.length;
+    setModalContent(slides[currentIndex]);
+  }
+
+  document.addEventListener('click', function(e){
+    if(e.target.closest('.gallery2-modal__nav--prev')) { e.preventDefault(); go(-1); }
+    if(e.target.closest('.gallery2-modal__nav--next')) { e.preventDefault(); go(1); }
+  });
+
+  document.addEventListener('keydown', function(e){
+    const modalEl = document.getElementById('galleryModal');
+    if(!modalEl) return;
+    if(!modalEl.classList.contains('show')) return;
+    if(e.key === 'ArrowLeft') { go(-1); }
+    if(e.key === 'ArrowRight') { go(1); }
+  });
+})();
+</script>
+</body>
+</html>
